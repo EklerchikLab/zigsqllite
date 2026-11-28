@@ -1,6 +1,6 @@
 .{
     .name = .sqlite,
-    .version = "0.0.0",
+    .version = "0.0.1",
     .fingerprint = 0xb8bb8682d45857dc,
     .minimum_zig_version = "0.18.0-dev.1186+9dd2c8c88",
     .paths = .{
